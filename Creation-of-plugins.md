@@ -45,6 +45,9 @@ A WorldPlugin is tied to a specific world, that's why a constructor parameter is
 # How to create a global plugin
 It's similar to a world plugin, but GlobalPlugin is used instead of WorldPlugin:
 ```scala
+import org.mcphoton.plugin.GlobalPlugin
+import com.electronwill.macros.PluginMain
+
 @PluginMain
 class MyPlugin extends GlobalPlugin {
     val name = "MyPlugin"
