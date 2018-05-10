@@ -41,8 +41,8 @@ class PluginExample extends Plugin {
 object PluginExample extends PluginDescription {
   override val name = "ElectronWill's Example"
   override val version = "1.0.0"
-  override val optionalDeps = Seq("PluginA", "PluginB")
-  override val requiredDeps = Nil
+  override val optionalDeps = Seq("PluginA", "PluginB") // 2 optional dependencies
+  override val requiredDeps = Nil // No required dependencies
 }
 ```
 Notice how we've the companion object to provide the PluginDescription. It isn't mandatory to provide the description with the companion object, you can use another class if you prefer.
