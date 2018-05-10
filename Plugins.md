@@ -11,7 +11,8 @@ import org.tuubes.core.plugins.{Plugin, PluginDescription}
 
 /**
  * An example of plugin class.
- * Note: the override modifiers aren't mandatory here, but I've let them to show that the methods and values come from the parent trait.
+ * Note: the override modifiers aren't mandatory here, but I've let them
+ * to show that the methods and values come from the parent trait.
  */
 class PluginExample extends Plugin {
   override val description = PluginExample
@@ -34,7 +35,8 @@ class PluginExample extends Plugin {
 }
 
 /**
- * The companion object extends PluginDescription. The PluginDescription is needed to load the plugin.
+ * The companion object extends PluginDescription.
+ * The PluginDescription is needed to load the plugin.
  */
 object PluginExample extends PluginDescription {
   override val name = "ElectronWill's Example"
