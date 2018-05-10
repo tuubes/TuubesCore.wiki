@@ -49,9 +49,9 @@ Notice how we've used the companion object to provide the `description` of the p
 
 ## A plugin's life
 1. Tuubes inspects the plugin file and finds its description and main class.
-2. Tuubes loads the plugin and its dependencies (if any), that is, it creates an instance of the plugin class. The plugin's state is INIT.
-3. Tuubes calls `onLoad()`. The plugin's state is now LOADED.
+2. Tuubes loads the plugin and its dependencies (if any), that is, it creates an instance of the plugin class. The plugin's state is **INIT**.
+3. Tuubes calls `onLoad()`. The plugin's state is now **LOADED**.
 4. Then, it enables the plugin in some worlds (possibly none), calling `onEnable(World)`.
 5. The plugin happily lives in the server, reacting to events and doing stuff.
 6. Sometimes, the plugin is enabled in more worlds and disabled in others. `onEnable(World)` and `onDisable(World)` are called as needed.
-7. All good things come to an end. Tuubes disables the plugin, calling `onDisable(World)` for each world where the plugin is enabled, and then `onUnload()`. The plugin's state is now TERMINATED, forever. Goodbye, little plugin!
+7. All good things come to an end. Tuubes disables the plugin, calling `onDisable(World)` for each world where the plugin is enabled, and then `onUnload()`. The plugin's state is now **TERMINATED**, forever. Goodbye, little plugin!
