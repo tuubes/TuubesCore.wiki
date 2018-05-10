@@ -1,1 +1,1 @@
-Tuubes, The Ultimate Universal Block Engine Server, is an LGPLv3 project started by [TheElectronWill](https://github.com/TheElectronWill)
+Tuubes, The Ultimate Universal Block Engine Server, is a free (libre) project started by [TheElectronWill](https://github.com/TheElectronWill)
