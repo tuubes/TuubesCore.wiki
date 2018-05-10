@@ -55,3 +55,12 @@ Notice how we've used the companion object to provide the `description` of the p
 5. The plugin happily lives in the server, reacting to events and doing stuff.
 6. Sometimes, the plugin is enabled in more worlds and disabled in others. `onEnable(World)` and `onDisable(World)` are called as needed.
 7. All good things come to an end. Tuubes disables the plugin, calling `onDisable(World)` for each world where the plugin is enabled, and then `onUnload()`. The plugin's state is now **TERMINATED**, forever. Goodbye, little plugin!
+
+TL;DR:
+1. Plugin file inspection
+2. Plugin instance created, **state = INIT**
+3. `onLoad()`, **state = LOADED**
+4. `onEnable(World)` with zero or more worlds
+5. doing stuff
+6. `onDisable(World)` for each world
+7. `onUnload()`, **state = TERMINATED** definitively
