@@ -45,7 +45,7 @@ object PluginExample extends PluginDescription {
   override val requiredDeps = Nil // No required dependencies
 }
 ```
-Notice how we've used the companion object to provide the `description` of the plugin. It isn't mandatory to use the companion object, you can use another class if you prefer.
+Notice how we've used the companion object to provide the `description` of the plugin. You have to use the companion object, otherwise Tuubes cannot initialize the description before the plugin, and the plugin won't load.
 
 ## A plugin's life
 1. Tuubes inspects the plugin file and finds its description and main class.
